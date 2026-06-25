@@ -1,0 +1,74 @@
+{
+  "role_title": "Senior AI Engineer",
+
+  "experience_range": {
+    "min": 5,
+    "max": 9
+  },
+
+  "target_archetype": "search_ml_engineer",
+
+  "must_have": [
+    "retrieval_systems",
+    "ranking_systems",
+    "vector_databases",
+    "python",
+    "evaluation_frameworks"
+  ],
+
+  "good_to_have": [
+    "lora",
+    "qlora",
+    "peft",
+    "learning_to_rank",
+    "hr_tech",
+    "distributed_systems",
+    "open_source"
+  ],
+
+  "negative_signals": [
+    "pure_research_only",
+    "langchain_only_experience",
+    "no_recent_production_coding",
+    "consulting_only_career",
+    "cv_only_background",
+    "speech_only_background"
+  ],
+
+  "behavioral_preferences": [
+    "open_to_work",
+    "recruiter_engagement",
+    "recent_activity"
+  ],
+
+  "behavioral_importance": {
+    "open_to_work": true,
+    "recent_activity": true,
+    "recruiter_response_rate": true,
+    "interview_completion_rate": true
+  },
+
+  "location_preferences": [
+    "noida",
+    "pune",
+    "delhi_ncr",
+    "hyderabad",
+    "mumbai"
+  ],
+
+  "required_experience_signals": [
+    "retrieval_systems",
+    "ranking_systems",
+    "recommendation_systems",
+    "matching_systems",
+    "production_ml"
+  ],
+
+  "preferred_notice_period_days": 30,
+
+  "hidden_intent": "Production search, retrieval, ranking or matching engineer who can ship quickly in a startup environment.",
+
+  "raw_text": "Senior AI Engineer — Founding Team. We need someone simultaneously comfortable with deep technical depth in modern ML systems — embeddings, retrieval, ranking, LLMs, fine-tuning — and a scrappy product-engineering attitude willing to ship a working ranker in a week even if the underlying ML is obviously suboptimal, because we need to learn from real users before we know what to actually optimize for. The high-level mandate: own the intelligence layer of Redrob's product. That means the ranking, retrieval, and matching systems that decide what recruiters see when they search for candidates and what candidates see when they search for roles. First 90 days: audit what we currently have (mostly BM25 plus rule-based scoring), ship a v2 ranking system that demonstrably improves recruiter-engagement metrics involving embeddings, hybrid retrieval, and probably some LLM-based re-ranking, then set up the evaluation infrastructure — offline benchmarks, online A/B testing, recruiter-feedback loops. Things you absolutely need: production experience with embeddings-based retrieval systems such as sentence-transformers, OpenAI embeddings, BGE, E5. Production experience with vector databases or hybrid search infrastructure such as Pinecone, Weaviate, Qdrant, Milvus, OpenSearch, Elasticsearch, FAISS. Strong Python. Hands-on experience designing evaluation frameworks for ranking systems — NDCG, MRR, MAP, offline-to-online correlation, A/B test interpretation. Things we'd like: LLM fine-tuning experience with LoRA, QLoRA, PEFT. Experience with learning-to-rank models such as XGBoost-based or neural. Prior exposure to HR-tech, recruiting tech, or marketplace products. Background in distributed systems or large-scale inference optimization. Open-source contributions in the AI/ML space. Disqualifiers: pure research environments without production deployment, AI experience consisting primarily of recent LangChain to call OpenAI without pre-LLM-era ML production experience, senior engineers who have not written production code in the last 18 months, people whose entire career is at consulting firms, people whose primary expertise is computer vision, speech, or robotics without significant NLP and information retrieval exposure.",
+
+  "embedding_text": "Senior AI Engineer building production search retrieval and ranking systems for a talent intelligence platform. Own the ranking retrieval and matching systems that decide what recruiters see when they search for candidates. Ship a v2 ranking system using embeddings hybrid retrieval and LLM-based re-ranking. Set up evaluation infrastructure with offline benchmarks online A/B testing and recruiter feedback loops. Required: embeddings-based retrieval systems using sentence-transformers BGE E5 OpenAI embeddings. Vector databases including Pinecone Weaviate Qdrant Milvus FAISS OpenSearch Elasticsearch. Hybrid search combining dense and sparse retrieval. Ranking systems learning-to-rank NDCG MRR MAP evaluation frameworks. Strong Python production ML deployment. Nice to have: LoRA QLoRA PEFT fine-tuning XGBoost LambdaMART learning to rank distributed systems open source contributions NLP information retrieval recommendation systems. Must have shipped end-to-end ranking search or recommendation system to real users at meaningful scale. Product company experience startup environment ship fast iterate on real user data."
+}

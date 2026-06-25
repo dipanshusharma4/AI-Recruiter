@@ -2,7 +2,7 @@ import json
 import time
 
 from Parsers.candidate_parser import extract_features
-from Parsers.consistency_checker import check_consistency_batch
+from consistency_checker import check_consistency_batch
 
 
 def main():

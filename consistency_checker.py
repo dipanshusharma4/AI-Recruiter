@@ -1,33 +1,3 @@
-"""
-STEP 4 — Consistency Checking
-==============================
-Detects "keyword stuffers" and honeypot traps by verifying whether each
-claimed skill is actually evidenced in the candidate's career history text.
-
-Performance target: < 0.5 ms per candidate (pure Python string ops only —
-no LLMs, no spaCy, no dense embeddings).
-
-Key output fields added to each candidate dict
-────────────────────────────────────────────────
-  skills[i].history_alignment_score  float  1.0 = grounded, 0.0 = ungrounded
-  skills[i].is_ungrounded             bool   True when score == 0.0
-  ungrounded_skill_count              int
-  ungrounded_skill_ratio              float  ungrounded / total_skill_count
-  grounded_relevant_skill_count       int    count of skills with score 1.0
-
-Design notes
-────────────
-* Normalisation is done ONCE per candidate (career_text lowercased +
-  punctuation stripped) and re-used for every skill in the loop.
-* The punctuation translation table is pre-compiled at module import time so
-  there is zero per-call setup cost.
-* assessment_score acts as a verified override: any skill that carries a
-  platform score is treated as grounded regardless of text evidence.
-* Multi-word skill names are checked as a single substring; single-character
-  tokens (e.g. "C") use whole-word boundary matching via a fast regex so we
-  don't false-positive on "Cisco" or "PyTorch".
-"""
-
 import re
 import string
 from typing import Any

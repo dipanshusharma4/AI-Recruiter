@@ -14,10 +14,12 @@ from .archetype_definitions import ARCHETYPE_DEFINITIONS
 from .preprocess import build_candidate_text
 
 
-TITLE_WEIGHT = 5
-SKILL_WEIGHT = 3
-CAREER_WEIGHT = 2
-SUMMARY_WEIGHT = 1
+# Heuristic Weights: The fundamental problem was that skills outscored career history.
+# Rebalanced to make career history (8) the ground truth and skills (1) a weak signal.
+TITLE_WEIGHT = 10
+CAREER_WEIGHT = 8
+SUMMARY_WEIGHT = 2
+SKILL_WEIGHT = 1
 
 
 def contains(text, keyword):
@@ -124,6 +126,10 @@ def detect_archetype(candidate, jd_features):
     if total_score > 0:
         confidence = round(best_score / total_score, 2)
 
+    # This catches any remaining keyword stuffer edge cases without needing Step 4.
+    if confidence < 0.45:
+        predicted = "uncertain"
+
     return {
 
         "archetype": predicted,
@@ -131,10 +137,10 @@ def detect_archetype(candidate, jd_features):
         "archetype_confidence": confidence,
 
         "is_target_archetype":
-            predicted == jd_features["target_archetype"],
+            predicted == jd_features.get("target_archetype", ""),
 
         "archetype_signals":
-            signals[predicted],
+            signals.get(predicted, []),
 
         # Useful for debugging and future ranking
         "archetype_scores":

@@ -3,111 +3,126 @@ classifier.py
 
 Step 2 - Archetype Detection
 
-Uses title, skills and career text to assign
-an archetype to every candidate.
+Uses weighted scoring based on:
+1. Current Title
+2. Skills
+3. Career History
+4. Professional Summary
 """
 
-from archetype_definitions import ARCHETYPES
+from .archetype_definitions import ARCHETYPE_DEFINITIONS
+from .preprocess import build_candidate_text
 
 
-# ------------------------------
-# helper
-# ------------------------------
+TITLE_WEIGHT = 5
+SKILL_WEIGHT = 3
+CAREER_WEIGHT = 2
+SUMMARY_WEIGHT = 1
+
 
 def contains(text, keyword):
+    if not text:
+        return False
     return keyword.lower() in text.lower()
 
 
-# ------------------------------
-# score one archetype
-# ------------------------------
-
-def score_archetype(candidate, archetype):
-
+def score_field(text, keywords, weight):
     score = 0
+    matched = []
 
-    signals = []
+    for keyword in keywords:
+        if contains(text, keyword):
+            score += weight
+            matched.append(keyword)
+
+    return score, matched
+
+
+def score_archetype(candidate, definition):
+
+    total_score = 0
+    matched_signals = []
 
     title = candidate.get("current_title", "")
     skills = candidate.get("skill_text", "")
     career = candidate.get("career_text", "")
+    summary = candidate.get("summary_text", "")
 
-    # ---------------- TITLE ----------------
+    # ---------- TITLE ----------
+    score, matches = score_field(
+        title,
+        definition["title"],
+        TITLE_WEIGHT
+    )
 
-    for word in archetype["title"]:
+    total_score += score
+    matched_signals.extend(matches)
 
-        if contains(title, word):
+    # ---------- SKILLS ----------
+    score, matches = score_field(
+        skills,
+        definition["skills"],
+        SKILL_WEIGHT
+    )
 
-            score += 3
+    total_score += score
+    matched_signals.extend(matches)
 
-            signals.append(word)
+    # ---------- CAREER ----------
+    score, matches = score_field(
+        career,
+        definition["career"],
+        CAREER_WEIGHT
+    )
 
-    # ---------------- SKILLS ----------------
+    total_score += score
+    matched_signals.extend(matches)
 
-    for word in archetype["skills"]:
+    # ---------- SUMMARY ----------
+    all_keywords = (
+        definition["title"]
+        + definition["skills"]
+        + definition["career"]
+    )
 
-        if contains(skills, word):
+    score, matches = score_field(
+        summary,
+        all_keywords,
+        SUMMARY_WEIGHT
+    )
 
-            score += 2
+    total_score += score
+    matched_signals.extend(matches)
 
-            signals.append(word)
+    return total_score, list(set(matched_signals))
 
-    # ---------------- CAREER ----------------
-
-    for word in archetype["career"]:
-
-        if contains(career, word):
-
-            score += 2
-
-            signals.append(word)
-
-    return score, signals
-
-
-# ------------------------------
-# classify candidate
-# ------------------------------
 
 def detect_archetype(candidate, jd_features):
 
-    archetype_scores = {}
+    scores = {}
 
-    archetype_signals = {}
+    signals = {}
 
-    total_score = 0
+    for archetype, definition in ARCHETYPE_DEFINITIONS.items():
 
-    # score every archetype
+        score, matched = score_archetype(
+            candidate,
+            definition
+        )
 
-    for name, definition in ARCHETYPES.items():
+        scores[archetype] = score
+        signals[archetype] = matched
 
-        score, signals = score_archetype(candidate, definition)
+    predicted = max(scores, key=scores.get)
 
-        archetype_scores[name] = score
+    best_score = scores[predicted]
 
-        archetype_signals[name] = signals
+    total_score = sum(scores.values())
 
-        total_score += score
+    confidence = 0
 
-    # winner
-
-    predicted = max(archetype_scores, key=archetype_scores.get)
-
-    winner_score = archetype_scores[predicted]
-
-    # confidence
-
-    if total_score == 0:
-
-        confidence = 0
-
-    else:
-
-        confidence = round(winner_score / total_score, 2)
-
-    # compare with jd
-
-    is_target = predicted == jd_features["target_archetype"]
+    if total_score > 0:
+        confidence = round(best_score / total_score, 2)
 
     return {
 
@@ -115,8 +130,13 @@ def detect_archetype(candidate, jd_features):
 
         "archetype_confidence": confidence,
 
-        "is_target_archetype": is_target,
+        "is_target_archetype":
+            predicted == jd_features["target_archetype"],
 
-        "archetype_signals": archetype_signals[predicted]
+        "archetype_signals":
+            signals[predicted],
 
+        # Useful for debugging and future ranking
+        "archetype_scores":
+            scores
     }

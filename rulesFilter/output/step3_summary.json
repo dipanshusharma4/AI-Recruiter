@@ -1,0 +1,159 @@
+{
+    "total": 50,
+    "passed": 1,
+    "rejected": 49,
+    "pass_rate": 0.02,
+    "rejection_breakdown": {
+        "not_in_india_no_relocation": 9,
+        "disqualified_archetype": 47,
+        "consulting_only_career": 6,
+        "experience_too_low": 13
+    },
+    "multi_violation": [
+        {
+            "candidate_id": "CAND_0000003",
+            "current_title": "Customer Support",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career",
+                "experience_too_low",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000004",
+            "current_title": "Marketing Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000008",
+            "current_title": "Operations Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000009",
+            "current_title": "Mechanical Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000011",
+            "current_title": "QA Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000012",
+            "current_title": "Operations Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000013",
+            "current_title": "Civil Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000022",
+            "current_title": "Mechanical Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000023",
+            "current_title": "Software Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000024",
+            "current_title": "HR Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000027",
+            "current_title": "DevOps Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000028",
+            "current_title": "Operations Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000037",
+            "current_title": "Business Analyst",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "not_in_india_no_relocation"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000039",
+            "current_title": "Marketing Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000040",
+            "current_title": "Customer Support",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000047",
+            "current_title": "Project Manager",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "consulting_only_career",
+                "experience_too_low"
+            ]
+        },
+        {
+            "candidate_id": "CAND_0000049",
+            "current_title": "Mechanical Engineer",
+            "rejection_reasons": [
+                "disqualified_archetype",
+                "not_in_india_no_relocation"
+            ]
+        }
+    ]
+}

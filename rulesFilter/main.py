@@ -61,10 +61,14 @@ def main():
     print(f"Loaded {len(candidates)} candidates\n")
 
     # 2. Apply rules
-    apply_rules_filter_batch(candidates, jd_features)
+    # 2. Apply rules
+    candidates = apply_rules_filter_batch(candidates, jd_features)
+
+    SUMMARY_FILE = OUTPUT_DIR / "step3_summary.json"
 
     # 3. Summarise
     summary = filter_summary(candidates)
+    save_json(summary, SUMMARY_FILE)
 
     # 4. Save output
     save_json(candidates, OUTPUT_FILE)

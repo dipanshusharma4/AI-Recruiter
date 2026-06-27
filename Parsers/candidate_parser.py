@@ -255,6 +255,7 @@ def extract_signals(signals: dict) -> dict:
         "recruiter_response_rate": signals.get("recruiter_response_rate", 0),
         "avg_response_time_hours": signals.get("avg_response_time_hours", 0),
         "willing_to_relocate": signals.get("willing_to_relocate", False),
+        "last_active_date": signals.get("last_active_date"),
 
         # Activity-related
         "profile_views_received_30d": signals.get("profile_views_received_30d", 0),

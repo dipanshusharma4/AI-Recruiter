@@ -37,11 +37,11 @@ RULES = [
     # Hard floor = jd_features["experience_range"]["min"] - 1
     # The -1 buffer avoids cutting borderline candidates.
     {
-        "field":            "years_of_experience",
-        "operator":         "less_than_jd_min",
-        "value":            "experience_range.min",
-        "jd_driven":        True,
-        "rejection_reason": "experience_too_low",
+    "field": "years_of_experience",
+    "operator": "less_than",
+    "value": "experience_range.min",
+    "jd_driven": True,
+    "rejection_reason": "experience_too_low",
     },
 
     # ── 4. Not in India and not willing to relocate ───────────────────────────

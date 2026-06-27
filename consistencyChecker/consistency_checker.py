@@ -120,83 +120,26 @@ def check_consistency(candidate: dict) -> dict:
     return candidate
 
 
-def check_consistency_batch(candidates: list) -> list:
-    """
-    Run consistency checking over an entire list of candidate dicts.
+# def check_consistency_batch(candidates: list) -> list:
+#     """
+#     Run consistency checking over an entire list of candidate dicts.
 
-    Processes records sequentially in pure Python — no threads, no processes —
-    which is intentional: the GIL-free overhead of spawning threads/processes
-    would only help if the workload were CPU-bound across multiple cores, but
-    this function is intentionally I/O-light and memory-bound, so a simple
-    loop is fastest for the target machine.
+#     Processes records sequentially in pure Python — no threads, no processes —
+#     which is intentional: the GIL-free overhead of spawning threads/processes
+#     would only help if the workload were CPU-bound across multiple cores, but
+#     this function is intentionally I/O-light and memory-bound, so a simple
+#     loop is fastest for the target machine.
 
-    Parameters
-    ----------
-    candidates : list of feature dicts (from candidate_parser or loaded from
-                 extracted_features.json)
+#     Parameters
+#     ----------
+#     candidates : list of feature dicts (from candidate_parser or loaded from
+#                  extracted_features.json)
 
-    Returns
-    -------
-    The same list, each dict mutated in-place.
-    """
-    for candidate in candidates:
-        check_consistency(candidate)
-    return candidates
+#     Returns
+#     -------
+#     The same list, each dict mutated in-place.
+#     """
+#     for candidate in candidates:
+#         check_consistency(candidate)
+#     return candidates
 
-
-# ─────────────────────────────────────────────────────────────────────────────
-# Standalone smoke-test / benchmark (run directly: python consistency_checker.py)
-# ─────────────────────────────────────────────────────────────────────────────
-
-if __name__ == "__main__":
-    import json
-    import time
-    from pathlib import Path
-
-    # ── locate data file relative to this script's location ──────────────────
-    root = Path(__file__).resolve().parent.parent
-    features_path = root / "extracted_features.json"
-
-    if not features_path.exists():
-        print(f"[ERROR] Could not find {features_path}")
-        raise SystemExit(1)
-
-    with features_path.open(encoding="utf-8") as fh:
-        candidates = json.load(fh)
-
-    n = len(candidates)
-    print(f"Loaded {n} candidates from {features_path.name}")
-
-    # ── benchmark ─────────────────────────────────────────────────────────────
-    t0 = time.perf_counter()
-    check_consistency_batch(candidates)
-    elapsed_s = time.perf_counter() - t0
-
-    elapsed_ms = elapsed_s * 1000
-    per_candidate_ms = elapsed_ms / n if n else 0
-
-    sep = "-" * 50
-    print(f"\n{sep}")
-    print(f"  Processed : {n:,} candidates")
-    print(f"  Total time: {elapsed_ms:.2f} ms")
-    print(f"  Per record: {per_candidate_ms:.4f} ms  (target < 0.50 ms)")
-    print(f"  {'PASS' if per_candidate_ms < 0.5 else 'FAIL -- exceeds 0.5 ms budget'}")
-    print(sep)
-
-    # ── spot-check first candidate ────────────────────────────────────────────
-    c = candidates[0]
-    print(f"\nSpot-check: {c.get('candidate_id')} — {c.get('name')}")
-    print(f"  ungrounded_skill_count      : {c['ungrounded_skill_count']}")
-    print(f"  ungrounded_skill_ratio      : {c['ungrounded_skill_ratio']}")
-    print(f"  grounded_relevant_skill_count: {c['grounded_relevant_skill_count']}")
-    print()
-    for s in c.get("extracted_skills", []):
-        tag = "ok" if not s["is_ungrounded"] else "XX"
-        asmt = f" [assessed={s['assessment_score']}]" if s.get("assessment_score") is not None else ""
-        print(f"  [{tag}]  {s['name']:<30} score={s['history_alignment_score']}{asmt}")
-
-    # ── save annotated output ─────────────────────────────────────────────────
-    out_path = root / "extracted_features.json"
-    with out_path.open("w", encoding="utf-8") as fh:
-        json.dump(candidates, fh, indent=2, ensure_ascii=False)
-    print(f"\nAnnotated output saved -> {out_path.name}")

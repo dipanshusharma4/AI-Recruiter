@@ -239,11 +239,17 @@ def run_embedding_similarity(
     print(f"JD vector shape: {jd_vector.shape}")
 
     # 2. Build candidate vectors
+    use_cache = False
     if embeddings_cache and Path(embeddings_cache).exists():
         print(f"\nLoading cached embeddings from {embeddings_cache}...")
         candidate_vectors = load_vectors(embeddings_cache)
-        print(f"Loaded: {candidate_vectors.shape}")
-    else:
+        if len(candidate_vectors) == len(candidates):
+            print(f"Loaded: {candidate_vectors.shape}")
+            use_cache = True
+        else:
+            print(f"Cache size mismatch ({len(candidate_vectors)} vs {len(candidates)}). Recomputing...")
+            
+    if not use_cache:
         print(f"\nEmbedding {len(candidates)} candidates (career_text only)...")
         texts = [build_candidate_text(c) for c in candidates]
         candidate_vectors = embed_batch(model, texts, is_query=False)

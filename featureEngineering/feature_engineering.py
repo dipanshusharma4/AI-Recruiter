@@ -94,7 +94,7 @@ def response_time_score(hours) -> float:
     Cap at 200h (beyond that it's effectively unresponsive).
     """
     hours = safe(hours, 200)
-    return round(clamp(1.0 - (hours / 200), 0.0, 1.0), 3)
+    return clamp(1.0 - (hours / 200), 0.0, 1.0)
 
 
 def availability_score(candidate: dict) -> float:
@@ -115,13 +115,12 @@ def availability_score(candidate: dict) -> float:
     rts    = response_time_score(candidate.get("avg_response_time_hours"))
     icr    = clamp(safe(candidate.get("interview_completion_rate"), 0.5), 0, 1)
 
-    return round(
+    return (
         0.30 * otw +
         0.25 * rrr +
         0.20 * ns  +
         0.15 * rts +
-        0.10 * icr,
-        4
+        0.10 * icr
     )
 
 

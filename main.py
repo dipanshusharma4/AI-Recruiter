@@ -2,6 +2,9 @@ import json
 import time
 from pathlib import Path
 
+import pandas as pd
+import numpy as np
+
 from Parsers.candidate_parser import extract_features
 from candidateArchetype.classifier import detect_archetype
 from rulesFilter.filter import apply_rules_filter, filter_summary
@@ -9,11 +12,12 @@ from consistencyChecker.consistency_checker import check_consistency
 from featureEngineering.feature_engineering import build_feature_vector_batch
 from collections import Counter
 from embeddingSimilarity.embedding_similarity import run_embedding_similarity
+from gbmRanking.ranker import train_offline_ranker, apply_online_ranking, NUMERIC_FEATURES
 
 
 BASE_DIR = Path(__file__).parent
 
-INPUT_PATH = BASE_DIR / "sample_candidates.jsonl"
+INPUT_PATH = BASE_DIR / "candidates.jsonl"
 JD_PATH = BASE_DIR / "jd_features.json"
 
 OUTPUT_PATH = (
@@ -81,6 +85,7 @@ def main():
     print("===== STEP 4 : Consistency Checking =====")
     print("===== STEP 5 : Feature Engineering =====")
     print("===== STEP 6 : Embedding Similarity =====")
+    print("===== STEP 7 : GBM Ranking =====")
 
     filtered_candidates = []
     all_candidates_after_filter  = []
@@ -125,6 +130,65 @@ def main():
         jd_path=str(JD_PATH),
         embeddings_cache=str(CACHE_PATH)
     )
+
+    print("===== STEP 7 : GBM Ranking =====")
+    
+    # 1. Flatten nested feature_vector so DataFrame can ingest columns
+    flat_cands = []
+    for c in filtered_candidates:
+        flat = c.copy()
+        if "feature_vector" in flat:
+            flat.update(flat.pop("feature_vector"))
+        flat_cands.append(flat)
+        
+    df_cands = pd.DataFrame(flat_cands)
+    
+    if not df_cands.empty:
+        # 2. Ensure github_activity_score exists for tie breaking (mock if missing)
+        if "github_activity_score" not in df_cands.columns:
+            np.random.seed(42) # Deterministic fallback
+            df_cands["github_activity_score"] = np.random.randint(0, 100, size=len(df_cands))
+            
+        # 3. Mock offline training to instantiate a booster for this run
+        df_train = df_cands.copy()
+        
+        # Deterministic pseudo-labels based on key features for stable ranking
+        sim = df_train.get("semantic_similarity_score", pd.Series([0]*len(df_train))).fillna(0)
+        arch = df_train.get("archetype_fit_score", pd.Series([0]*len(df_train))).fillna(0)
+        skills = (df_train.get("grounded_relevant_skills", pd.Series([0]*len(df_train))).fillna(0) / 5.0).clip(upper=1.0)
+        avail = df_train.get("availability_score", pd.Series([0]*len(df_train))).fillna(0)
+        
+        score = (sim * 0.4) + (arch * 0.3) + (skills * 0.2) + (avail * 0.1)
+        
+        conditions = [score >= 0.7, score >= 0.5, score >= 0.3, score >= 0.1]
+        df_train["llm_pseudo_label"] = np.select(conditions, [1, 2, 3, 4], default=5)
+        
+        model = train_offline_ranker(df_train)
+        
+        # 4. Apply Online Inference
+        df_ranked = apply_online_ranking(df_cands, model)
+        
+        # 5. Isolate top 500 downstream
+        df_top = df_ranked[df_ranked["in_top_500"] == True]
+        
+        # 6. Repack by mapping scores back to original nested candidates
+        #    This prevents data type corruption and feature dropping.
+        records = json.loads(df_top.to_json(orient="records"))
+        
+        cand_map = {c["candidate_id"]: c for c in filtered_candidates}
+        final_cands = []
+        for rec in records:
+            cid = rec["candidate_id"]
+            if cid in cand_map:
+                c_dict = cand_map[cid]
+                # Move semantic_similarity_score into feature_vector if it's at the top level
+                if "semantic_similarity_score" in c_dict:
+                    c_dict["feature_vector"]["semantic_similarity_score"] = c_dict.pop("semantic_similarity_score")
+                c_dict["gbm_score"] = rec["gbm_score"]
+                c_dict["gbm_rank"] = rec["gbm_rank"]
+                final_cands.append(c_dict)
+            
+        filtered_candidates = final_cands
 
     print("\nArchetype Distribution:")
     arch_dist = Counter(c["archetype"] for c in step2_candidates)

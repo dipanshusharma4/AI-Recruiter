@@ -48,10 +48,6 @@ def _score_skill(skill: dict, norm_career: str) -> float:
                   assessment_score (may be None)
     norm_career : pre-normalised career_text for this candidate
     """
-    # CRITICAL OVERRIDE: platform-verified assessment score → always grounded
-    if skill.get("assessment_score") is not None:
-        return 1.0
-
     norm_skill = _normalise(skill.get("name", ""))
     stripped = norm_skill.strip()
     if not stripped:

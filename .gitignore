@@ -15,6 +15,7 @@ venv.bak/
 # Project Specific Directories
 # Ignore generated pipeline outputs and embeddings caches
 output/
+team_jalebifafda.csv
 
 # Large Datasets
 # Ignore the large 100k+ candidates dataset, keep sample_candidates.json if needed

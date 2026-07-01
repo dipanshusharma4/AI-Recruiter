@@ -62,6 +62,9 @@ def load_model(model_name: str = "BAAI/bge-small-en-v1.5"):
     from sentence_transformers import SentenceTransformer
     print(f"Loading model: {model_name}")
     model = SentenceTransformer(model_name)
+    
+    # Restrict max_seq_length to 256 to drastically reduce extreme padding computation on CPU
+    model.max_seq_length = 256
     print(f"Model ready — dim: {model.get_sentence_embedding_dimension()}")
     return model
 
@@ -84,7 +87,7 @@ def embed_single(model, text: str, is_query: bool = False) -> np.ndarray:
     return model.encode(text, normalize_embeddings=True)
 
 
-def embed_batch(model, texts: list, batch_size: int = 256,
+def embed_batch(model, texts: list, batch_size: int = 32,
                 is_query: bool = False) -> np.ndarray:
     """
     Embed a list of texts efficiently in batches.

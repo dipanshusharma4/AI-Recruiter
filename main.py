@@ -13,6 +13,7 @@ from featureEngineering.feature_engineering import build_feature_vector_batch
 from collections import Counter
 from embeddingSimilarity.embedding_similarity import run_embedding_similarity
 from gbmRanking.ranker import train_offline_ranker, apply_online_ranking, NUMERIC_FEATURES
+from explanationGeneration.pseudo_llm import finalize_recruiter_shortlist, export_submission
 
 
 BASE_DIR = Path(__file__).parent
@@ -86,6 +87,7 @@ def main():
     print("===== STEP 5 : Feature Engineering =====")
     print("===== STEP 6 : Embedding Similarity =====")
     print("===== STEP 7 : GBM Ranking =====")
+    print("===== STEP 8 : LLM Re-ranking =====")
 
     filtered_candidates = []
     all_candidates_after_filter  = []
@@ -170,6 +172,14 @@ def main():
         
         # 5. Isolate top 500 downstream
         df_top = df_ranked[df_ranked["in_top_500"] == True]
+
+        print("===== STEPS 8 & 9 : LLM Re-ranking & Explanations =====")
+        # Apply pseudo-LLM heuristic engine
+        df_top = finalize_recruiter_shortlist(df_top)
+        
+        # 10. Export to submission CSV
+        print("\n===== FINAL: Generating Hackathon Submission =====")
+        export_submission(df_top, "team_jalebifafda")
         
         # 6. Repack by mapping scores back to original nested candidates
         #    This prevents data type corruption and feature dropping.
@@ -186,6 +196,19 @@ def main():
                     c_dict["feature_vector"]["semantic_similarity_score"] = c_dict.pop("semantic_similarity_score")
                 c_dict["gbm_score"] = rec["gbm_score"]
                 c_dict["gbm_rank"] = rec["gbm_rank"]
+                c_dict["llm_score"] = rec["llm_score"]
+                c_dict["final_score"] = rec["final_score"]
+                c_dict["final_rank"] = rec["final_rank"]
+                c_dict["fit_tier"] = rec.get("fit_tier", "")
+                c_dict["explanation"] = rec.get("explanation", "")
+                c_dict["green_flags"] = rec.get("green_flags", [])
+                c_dict["red_flags"] = rec.get("red_flags", [])
+                
+                # Cleanup any stale fields from previous steps if they exist
+                for f in ["llm_rank", "llm_reasoning"]:
+                    if f in c_dict:
+                        del c_dict[f]
+                        
                 final_cands.append(c_dict)
             
         filtered_candidates = final_cands

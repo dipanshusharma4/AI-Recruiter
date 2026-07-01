@@ -7,7 +7,7 @@ Read a job description and actually understand what the role needs, not just pul
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 Make sure you have Python installed. The project relies on packages like `pandas`, `numpy`, `lightgbm`, `sentence-transformers`, and `faiss-cpu`.

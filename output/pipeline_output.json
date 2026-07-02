@@ -196,17 +196,17 @@
         "archetype_confidence": 0.65,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
             "pinecone",
-            "elasticsearch",
-            "ai engineer",
-            "bm25",
-            "ranking",
-            "retrieval",
             "reranking",
+            "bm25",
+            "recommendation",
+            "ai engineer",
             "production ml",
+            "retrieval",
+            "elasticsearch",
+            "nlp engineer",
             "semantic search",
-            "nlp engineer"
+            "ranking"
         ],
         "archetype_scores": {
             "search_ml_engineer": 31,
@@ -267,7 +267,7 @@
         "final_score": 5.0,
         "final_rank": 1,
         "fit_tier": "Tier 1",
-        "explanation": "With 8.9 years of experience, this Senior NLP Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 8.9 years of industry experience as a Senior NLP Engineer. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -477,21 +477,21 @@
         "archetype_confidence": 0.85,
         "is_target_archetype": true,
         "archetype_signals": [
-            "vector search",
-            "elasticsearch",
+            "embeddings",
             "information retrieval",
             "ai engineer",
-            "embeddings",
             "bm25",
-            "pytorch",
-            "ranking",
-            "retrieval",
-            "qdrant",
             "reranking",
-            "search system",
-            "production ml",
+            "vector search",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "production ml",
+            "retrieval",
+            "ranking",
+            "elasticsearch",
+            "qdrant",
+            "search system",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 46,
@@ -552,7 +552,7 @@
         "final_score": 4.9991,
         "final_rank": 2,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.7 years of experience, this Lead AI Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 6.7 years of experience, this Lead AI Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -764,19 +764,19 @@
         "archetype_confidence": 0.8,
         "is_target_archetype": true,
         "archetype_signals": [
-            "pinecone",
-            "weaviate",
-            "milvus",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
-            "bm25",
-            "ranking",
-            "machine learning engineer",
-            "retrieval",
+            "information retrieval",
+            "pinecone",
             "reranking",
+            "bm25",
+            "ai engineer",
+            "weaviate",
+            "recommendation systems",
             "production ml",
-            "recommendation systems"
+            "retrieval",
+            "milvus",
+            "machine learning engineer",
+            "ranking"
         ],
         "archetype_scores": {
             "search_ml_engineer": 37,
@@ -1063,20 +1063,20 @@
         "archetype_confidence": 0.71,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "information retrieval",
+            "pinecone",
+            "ai engineer",
+            "bm25",
             "recommendation",
             "weaviate",
-            "pinecone",
-            "elasticsearch",
-            "information retrieval",
-            "ai engineer",
-            "embeddings",
-            "sentence transformers",
-            "bm25",
-            "ranking",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "qdrant",
-            "re-ranking"
+            "sentence transformers",
+            "ranking",
+            "elasticsearch",
+            "qdrant"
         ],
         "archetype_scores": {
             "search_ml_engineer": 41,
@@ -1137,7 +1137,7 @@
         "final_score": 4.9984,
         "final_rank": 4,
         "fit_tier": "Tier 1",
-        "explanation": "A Senior AI Engineer with 7.8 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 7.8 years of industry experience as a Senior AI Engineer. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -1300,17 +1300,17 @@
         "archetype_confidence": 0.73,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "elasticsearch",
-            "nlp",
+            "faiss",
             "ai engineer",
-            "ranking",
+            "recommendation",
+            "semantic search",
+            "weaviate",
+            "recommendation systems",
             "retrieval",
             "machine learning engineer",
-            "semantic search",
-            "recommendation systems",
-            "faiss"
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -1581,17 +1581,17 @@
         "archetype_confidence": 0.67,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
             "hugging face",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
-            "ranking",
-            "retrieval",
+            "information retrieval",
             "reranking",
+            "ai engineer",
             "production ml",
+            "retrieval",
+            "nlp engineer",
             "semantic search",
-            "nlp engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -1652,7 +1652,7 @@
         "final_score": 4.9759,
         "final_rank": 6,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.2 years of experience, this Senior NLP Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A Senior NLP Engineer with 5.2 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -1871,22 +1871,22 @@
         "archetype_confidence": 0.57,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "vector search",
-            "nlp",
-            "applied ml engineer",
             "hugging face",
+            "applied ml engineer",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
             "faiss",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
-            "semantic search",
+            "recommendation",
+            "vector search",
+            "weaviate",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "ml engineer",
+            "machine learning engineer",
+            "semantic search",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 42,
@@ -1947,7 +1947,7 @@
         "final_score": 4.9729,
         "final_rank": 7,
         "fit_tier": "Tier 1",
-        "explanation": "A Applied ML Engineer with 6.8 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A Applied ML Engineer with 6.8 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -2182,21 +2182,21 @@
         "archetype_confidence": 0.51,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
+            "embeddings",
+            "applied ml engineer",
             "pinecone",
+            "ai engineer",
+            "recommendation",
             "vector search",
             "weaviate",
-            "nlp",
-            "applied ml engineer",
-            "ai engineer",
-            "embeddings",
+            "recommendation systems",
+            "production ml",
+            "retrieval",
+            "ml engineer",
             "ranking",
             "machine learning engineer",
             "qdrant",
-            "retrieval",
-            "production ml",
-            "recommendation systems",
-            "ml engineer"
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 36,
@@ -2257,7 +2257,7 @@
         "final_score": 4.949,
         "final_rank": 8,
         "fit_tier": "Tier 1",
-        "explanation": "With 8.0 years of experience, this Applied ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 8.0 years of industry experience as a Applied ML Engineer. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -2469,18 +2469,18 @@
         "archetype_confidence": 0.52,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "ai engineer",
             "recommendation",
             "weaviate",
-            "nlp",
-            "ai engineer",
-            "embeddings",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
-            "semantic search",
             "recommendation systems",
-            "nlp engineer"
+            "production ml",
+            "retrieval",
+            "nlp engineer",
+            "machine learning engineer",
+            "semantic search",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 30,
@@ -2541,7 +2541,7 @@
         "final_score": 4.9199,
         "final_rank": 9,
         "fit_tier": "Tier 1",
-        "explanation": "A NLP Engineer with 6.5 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 6.5 years of experience, this NLP Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -2783,18 +2783,18 @@
         "archetype_confidence": 0.56,
         "is_target_archetype": true,
         "archetype_signals": [
+            "ai engineer",
+            "bm25",
             "recommendation",
             "vector search",
-            "nlp",
-            "ai engineer",
-            "sentence transformers",
-            "bm25",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
+            "recommendation systems",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 35,
@@ -3060,18 +3060,18 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "elasticsearch",
-            "nlp",
             "hugging face",
             "ai engineer",
-            "search engineer",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
+            "recommendation",
             "semantic search",
-            "recommendation systems"
+            "weaviate",
+            "recommendation systems",
+            "production ml",
+            "retrieval",
+            "elasticsearch",
+            "machine learning engineer",
+            "search engineer",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -3132,7 +3132,7 @@
         "final_score": 4.8372,
         "final_rank": 11,
         "fit_tier": "Tier 1",
-        "explanation": "With 7.6 years of experience, this Search Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 7.6 years of industry experience as a Search Engineer. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -3330,20 +3330,20 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
-            "milvus",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
-            "sentence transformers",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
+            "information retrieval",
+            "pinecone",
+            "faiss",
+            "ai engineer",
+            "recommendation",
             "recommendation systems",
-            "faiss"
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "milvus",
+            "machine learning engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 27,
@@ -3404,7 +3404,7 @@
         "final_score": 4.8362,
         "final_rank": 12,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.5 years of experience, this Recommendation Systems Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A Recommendation Systems Engineer with 5.5 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -3572,15 +3572,15 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "ai engineer",
             "embeddings",
+            "faiss",
             "bm25",
-            "ranking",
-            "machine learning engineer",
+            "recommendation",
+            "ai engineer",
             "recommendation systems",
-            "faiss"
+            "machine learning engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 17,
@@ -3641,7 +3641,7 @@
         "final_score": 4.7897,
         "final_rank": 13,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.5 years of experience, this Recommendation Systems Engineer represents a Tier 1 fit. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A Recommendation Systems Engineer with 6.5 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -3882,21 +3882,21 @@
         "archetype_confidence": 0.81,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
             "information retrieval",
+            "pinecone",
             "ai engineer",
-            "sentence transformers",
             "bm25",
-            "ranking",
-            "production ml",
-            "machine learning engineer",
-            "qdrant",
-            "retrieval",
-            "search system",
+            "recommendation",
             "re-ranking",
+            "recommendation systems",
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "ranking",
+            "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "search system"
         ],
         "archetype_scores": {
             "search_ml_engineer": 46,
@@ -3957,7 +3957,7 @@
         "final_score": 4.7873,
         "final_rank": 14,
         "fit_tier": "Tier 1",
-        "explanation": "With 7.0 years of experience, this Staff Machine Learning Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "With 7.0 years of experience, this Staff Machine Learning Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -4177,18 +4177,18 @@
         "archetype_confidence": 0.45,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
-            "ai engineer",
             "embeddings",
+            "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
-            "machine learning engineer",
-            "retrieval",
+            "recommendation",
+            "recommendation systems",
             "production ml",
-            "recommendation systems"
+            "retrieval",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -4249,7 +4249,7 @@
         "final_score": 4.7849,
         "final_rank": 15,
         "fit_tier": "Tier 1",
-        "explanation": "A Recommendation Systems Engineer with 6.7 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 6.7 years of experience, this Recommendation Systems Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -4412,17 +4412,17 @@
         "archetype_confidence": 0.61,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "hugging face",
             "ai engineer",
+            "recommendation",
+            "recommendation systems",
+            "retrieval",
             "sentence transformers",
             "ranking",
-            "retrieval",
-            "qdrant",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 27,
@@ -4483,7 +4483,7 @@
         "final_score": 4.7796,
         "final_rank": 16,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 16.6 years of industry experience as a AI Engineer. The profile is highlighted by their background in Strong product-company background.. No major red flags were detected during the automated screen.",
+        "explanation": "A AI Engineer with 16.6 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -4696,18 +4696,18 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "milvus",
-            "ai engineer",
-            "information retrieval",
             "embeddings",
-            "ranking",
+            "information retrieval",
+            "faiss",
+            "ai engineer",
+            "recommendation",
+            "recommendation systems",
             "retrieval",
+            "milvus",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 34,
@@ -4768,7 +4768,7 @@
         "final_score": 4.7769,
         "final_rank": 17,
         "fit_tier": "Tier 1",
-        "explanation": "A AI Engineer with 16.9 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A AI Engineer with 16.9 years of experience who emerged as a Tier 1 profile. They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -4956,19 +4956,19 @@
         "archetype_confidence": 0.79,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
             "hugging face",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
-            "retrieval",
-            "qdrant",
-            "machine learning engineer",
+            "recommendation",
             "semantic search",
             "recommendation systems",
-            "nlp engineer"
+            "retrieval",
+            "sentence transformers",
+            "nlp engineer",
+            "ranking",
+            "machine learning engineer",
+            "elasticsearch",
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 34,
@@ -5029,7 +5029,7 @@
         "final_score": 4.7668,
         "final_rank": 18,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.2 years of experience, this NLP Engineer represents a Tier 1 fit. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A NLP Engineer with 5.2 years of experience who emerged as a Tier 1 profile. They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -5245,20 +5245,20 @@
         "archetype_confidence": 0.64,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "vector search",
-            "nlp",
             "hugging face",
-            "ai engineer",
             "embeddings",
-            "sentence transformers",
-            "pytorch",
+            "pinecone",
+            "faiss",
+            "ai engineer",
+            "recommendation",
+            "vector search",
+            "recommendation systems",
             "retrieval",
+            "sentence transformers",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -5319,7 +5319,7 @@
         "final_score": 4.7581,
         "final_rank": 19,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.0 years of experience, this Recommendation Systems Engineer represents a Tier 1 fit. The profile is highlighted by their background in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 6.0 years of industry experience as a Recommendation Systems Engineer. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -5509,19 +5509,19 @@
         "archetype_confidence": 0.64,
         "is_target_archetype": true,
         "archetype_signals": [
+            "applied ml engineer",
+            "faiss",
+            "ai engineer",
             "recommendation",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "applied ml engineer",
-            "ai engineer",
-            "ranking",
-            "faiss",
-            "retrieval",
-            "machine learning engineer",
             "semantic search",
             "recommendation systems",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 34,
@@ -5582,7 +5582,7 @@
         "final_score": 4.7552,
         "final_rank": 20,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 5.2 years of industry experience as a Applied ML Engineer. They demonstrate strong capability in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.2 years of industry experience as a Applied ML Engineer. They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -5765,18 +5765,18 @@
         "archetype_confidence": 0.48,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "ai engineer",
             "recommendation",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "milvus",
-            "ai engineer",
-            "embeddings",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "retrieval",
+            "milvus",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 24,
@@ -5837,7 +5837,7 @@
         "final_score": 4.7469,
         "final_rank": 21,
         "fit_tier": "Tier 1",
-        "explanation": "A Senior Data Scientist with 5.3 years of experience who emerged as a Tier 1 profile. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A Senior Data Scientist with 5.3 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -6055,17 +6055,17 @@
         "archetype_confidence": 0.56,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "ai engineer",
+            "bm25",
             "recommendation",
             "weaviate",
-            "nlp",
-            "ai engineer",
-            "embeddings",
-            "sentence transformers",
-            "bm25",
+            "recommendation systems",
             "retrieval",
+            "sentence transformers",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 19,
@@ -6126,7 +6126,7 @@
         "final_score": 4.7458,
         "final_rank": 22,
         "fit_tier": "Tier 1",
-        "explanation": "A Recommendation Systems Engineer with 7.9 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 7.9 years of industry experience as a Recommendation Systems Engineer. They demonstrate strong capability in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -6353,16 +6353,16 @@
         "archetype_confidence": 0.45,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "ai engineer",
             "bm25",
-            "ranking",
+            "recommendation",
+            "recommendation systems",
             "retrieval",
-            "qdrant",
+            "ranking",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 20,
@@ -6423,7 +6423,7 @@
         "final_score": 4.7448,
         "final_rank": 23,
         "fit_tier": "Tier 1",
-        "explanation": "A Recommendation Systems Engineer with 15.2 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 15.2 years of industry experience as a Recommendation Systems Engineer. The profile is highlighted by their background in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -6605,20 +6605,20 @@
         "archetype_confidence": 0.75,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "applied ml engineer",
-            "milvus",
+            "pinecone",
             "ai engineer",
-            "sentence transformers",
             "bm25",
-            "ranking",
+            "recommendation",
+            "recommendation systems",
             "retrieval",
+            "sentence transformers",
+            "milvus",
+            "ml engineer",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 39,
@@ -6679,7 +6679,7 @@
         "final_score": 4.7166,
         "final_rank": 24,
         "fit_tier": "Tier 1",
-        "explanation": "A Applied ML Engineer with 6.2 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "With 6.2 years of experience, this Applied ML Engineer represents a Tier 1 fit. They demonstrate strong capability in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -6888,19 +6888,19 @@
         "archetype_confidence": 0.42,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "elasticsearch",
-            "nlp",
             "hugging face",
-            "ai engineer",
             "embeddings",
-            "ranking",
-            "pytorch",
-            "machine learning engineer",
+            "ai engineer",
+            "faiss",
+            "recommendation",
             "semantic search",
+            "weaviate",
             "recommendation systems",
-            "faiss"
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -6961,7 +6961,7 @@
         "final_score": 4.7128,
         "final_rank": 25,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 6.5 years of industry experience as a Senior Data Scientist. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 6.5 years of industry experience as a Senior Data Scientist. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -7159,16 +7159,16 @@
         "archetype_confidence": 0.39,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "hugging face",
-            "ranking",
-            "pytorch",
+            "recommendation",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 24,
@@ -7229,7 +7229,7 @@
         "final_score": 4.6989,
         "final_rank": 26,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 6.9 years of industry experience as a Data Scientist. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 6.9 years of industry experience as a Data Scientist. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -7426,18 +7426,18 @@
         "archetype_confidence": 0.6,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
+            "faiss",
             "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
+            "recommendation",
+            "recommendation systems",
             "retrieval",
-            "qdrant",
+            "ranking",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "qdrant",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 31,
@@ -7709,20 +7709,20 @@
         "archetype_confidence": 0.78,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "hugging face",
             "information retrieval",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
-            "retrieval",
-            "qdrant",
-            "search system",
-            "production ml",
-            "semantic search",
+            "recommendation",
             "recommendation systems",
-            "nlp engineer"
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "nlp engineer",
+            "ranking",
+            "semantic search",
+            "qdrant",
+            "nlp",
+            "search system"
         ],
         "archetype_scores": {
             "search_ml_engineer": 42,
@@ -7783,7 +7783,7 @@
         "final_score": 4.683,
         "final_rank": 28,
         "fit_tier": "Tier 2",
-        "explanation": "A Senior NLP Engineer with 7.8 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "With 7.8 years of experience, this Senior NLP Engineer represents a Tier 2 fit. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -7967,18 +7967,18 @@
         "archetype_confidence": 0.52,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "milvus",
-            "ai engineer",
             "embeddings",
-            "ml engineer",
-            "ranking",
-            "pytorch",
+            "faiss",
+            "recommendation",
+            "ai engineer",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
-            "faiss"
+            "milvus",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -8039,7 +8039,7 @@
         "final_score": 4.6637,
         "final_rank": 29,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.8 years of experience, this AI Specialist represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 5.8 years of experience, this AI Specialist represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -8209,12 +8209,12 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "nlp",
-            "ranking",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
-            "ml engineer"
+            "ml engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -8275,7 +8275,7 @@
         "final_score": 4.6634,
         "final_rank": 30,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.1 years of experience, this Computer Vision Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A Computer Vision Engineer with 6.1 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -8484,22 +8484,22 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "hugging face",
-            "milvus",
-            "ai engineer",
             "embeddings",
-            "sentence transformers",
+            "pinecone",
+            "ai engineer",
             "bm25",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
-            "semantic search",
+            "recommendation",
             "recommendation systems",
-            "nlp engineer"
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "milvus",
+            "nlp engineer",
+            "machine learning engineer",
+            "semantic search",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 33,
@@ -8560,7 +8560,7 @@
         "final_score": 4.6333,
         "final_rank": 31,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.9 years of industry experience as a NLP Engineer. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "With 5.9 years of experience, this NLP Engineer represents a Tier 2 fit. They show proven evidence of Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -8757,18 +8757,18 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "applied ml engineer",
-            "milvus",
+            "pinecone",
             "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
-            "machine learning engineer",
+            "recommendation",
             "recommendation systems",
-            "ml engineer"
+            "milvus",
+            "ml engineer",
+            "machine learning engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 28,
@@ -8829,7 +8829,7 @@
         "final_score": 4.6309,
         "final_rank": 32,
         "fit_tier": "Tier 2",
-        "explanation": "With 7.4 years of experience, this Applied ML Engineer represents a Tier 2 fit. They show proven evidence of Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "A Applied ML Engineer with 7.4 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -9034,20 +9034,20 @@
         "archetype_confidence": 0.63,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "vector search",
-            "nlp",
             "hugging face",
             "information retrieval",
+            "pinecone",
             "ai engineer",
             "bm25",
-            "ranking",
+            "recommendation",
+            "vector search",
+            "recommendation systems",
             "retrieval",
-            "qdrant",
+            "ranking",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 37,
@@ -9108,7 +9108,7 @@
         "final_score": 4.628,
         "final_rank": 33,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 7.3 years of industry experience as a AI Engineer. The profile is highlighted by their background in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A AI Engineer with 7.3 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Strong product-company background.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -9284,18 +9284,18 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "hugging face",
+            "pinecone",
             "ai engineer",
-            "sentence transformers",
-            "pytorch",
-            "retrieval",
-            "machine learning engineer",
+            "recommendation",
+            "recommendation systems",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -9356,7 +9356,7 @@
         "final_score": 4.6245,
         "final_rank": 34,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.8 years of industry experience as a AI Engineer. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.8 years of industry experience as a AI Engineer. The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -9554,18 +9554,18 @@
         "archetype_confidence": 0.46,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
+            "recommendation",
+            "re-ranking",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "ml engineer",
+            "ranking",
             "search engineer",
             "qdrant",
-            "retrieval",
-            "re-ranking",
-            "ml engineer"
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 26,
@@ -9626,7 +9626,7 @@
         "final_score": 4.6235,
         "final_rank": 35,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.0 years of experience, this AI Research Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "A AI Research Engineer with 6.0 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -9846,18 +9846,18 @@
         "archetype_confidence": 0.46,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "nlp",
             "information retrieval",
             "ai engineer",
-            "ranking",
+            "faiss",
+            "recommendation",
+            "weaviate",
+            "recommendation systems",
+            "production ml",
             "retrieval",
             "machine learning engineer",
-            "production ml",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 30,
@@ -9918,7 +9918,7 @@
         "final_score": 4.6084,
         "final_rank": 36,
         "fit_tier": "Tier 2",
-        "explanation": "A Senior Data Scientist with 7.4 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "This candidate brings 7.4 years of industry experience as a Senior Data Scientist. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -10132,21 +10132,21 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "applied ml engineer",
+            "ai engineer",
             "recommendation",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "applied ml engineer",
-            "milvus",
-            "ai engineer",
-            "embeddings",
-            "ranking",
-            "pytorch",
-            "machine learning engineer",
-            "retrieval",
-            "production ml",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 37,
@@ -10207,7 +10207,7 @@
         "final_score": 4.6016,
         "final_rank": 37,
         "fit_tier": "Tier 1",
-        "explanation": "A Applied ML Engineer with 5.8 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.8 years of industry experience as a Applied ML Engineer. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -10418,20 +10418,20 @@
         "archetype_confidence": 0.61,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "vector search",
-            "nlp",
             "hugging face",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
-            "ranking",
+            "information retrieval",
+            "pinecone",
+            "ai engineer",
+            "recommendation",
+            "vector search",
+            "recommendation systems",
             "retrieval",
-            "qdrant",
+            "ranking",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 33,
@@ -10492,7 +10492,7 @@
         "final_score": 4.5881,
         "final_rank": 38,
         "fit_tier": "Tier 1",
-        "explanation": "A Senior Data Scientist with 6.6 years of experience who emerged as a Tier 1 profile. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 6.6 years of industry experience as a Senior Data Scientist. The profile is highlighted by their background in Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -10680,14 +10680,14 @@
         "archetype_confidence": 0.37,
         "is_target_archetype": true,
         "archetype_signals": [
+            "faiss",
             "recommendation",
-            "elasticsearch",
-            "nlp",
+            "production ml",
             "sentence transformers",
             "ml engineer",
-            "pytorch",
-            "production ml",
-            "faiss"
+            "elasticsearch",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 14,
@@ -10748,7 +10748,7 @@
         "final_score": 4.5783,
         "final_rank": 39,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.1 years of experience, this AI Specialist represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A AI Specialist with 6.1 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -10952,17 +10952,17 @@
         "archetype_confidence": 0.48,
         "is_target_archetype": true,
         "archetype_signals": [
+            "information retrieval",
             "recommendation",
             "vector search",
-            "nlp",
-            "milvus",
-            "information retrieval",
-            "sentence transformers",
-            "retrieval",
-            "qdrant",
-            "production ml",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "sentence transformers",
+            "milvus",
+            "ml engineer",
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -11023,7 +11023,7 @@
         "final_score": 4.5732,
         "final_rank": 40,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.1 years of experience, this ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "With 6.1 years of experience, this ML Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -11204,15 +11204,15 @@
         "archetype_confidence": 0.4,
         "is_target_archetype": true,
         "archetype_signals": [
-            "weaviate",
-            "vector search",
-            "pinecone",
-            "nlp",
             "embeddings",
-            "ranking",
-            "retrieval",
+            "pinecone",
+            "vector search",
+            "weaviate",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 17,
@@ -11273,7 +11273,7 @@
         "final_score": 4.5681,
         "final_rank": 41,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.6 years of experience, this AI Specialist represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A AI Specialist with 6.6 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -11454,14 +11454,14 @@
         "archetype_confidence": 0.37,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
             "hugging face",
             "embeddings",
-            "ranking",
-            "pytorch",
-            "retrieval",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -11522,7 +11522,7 @@
         "final_score": 4.5673,
         "final_rank": 42,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 6.4 years of industry experience as a Junior ML Engineer. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A Junior ML Engineer with 6.4 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -11726,19 +11726,19 @@
         "archetype_confidence": 0.77,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
+            "information retrieval",
+            "faiss",
             "bm25",
-            "pytorch",
-            "ranking",
-            "machine learning engineer",
-            "retrieval",
-            "semantic search",
+            "ai engineer",
+            "recommendation",
             "recommendation systems",
-            "faiss"
+            "retrieval",
+            "machine learning engineer",
+            "semantic search",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 33,
@@ -11799,7 +11799,7 @@
         "final_score": 4.5573,
         "final_rank": 43,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 7.2 years of industry experience as a Machine Learning Engineer. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "This candidate brings 7.2 years of industry experience as a Machine Learning Engineer. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -12006,20 +12006,20 @@
         "archetype_confidence": 0.75,
         "is_target_archetype": true,
         "archetype_signals": [
+            "hugging face",
+            "applied ml engineer",
+            "faiss",
+            "ai engineer",
             "recommendation",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "applied ml engineer",
-            "hugging face",
-            "ai engineer",
-            "ranking",
-            "faiss",
-            "retrieval",
-            "machine learning engineer",
             "semantic search",
             "recommendation systems",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 41,
@@ -12080,7 +12080,7 @@
         "final_score": 4.5544,
         "final_rank": 44,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 7.1 years of industry experience as a Applied ML Engineer. They show proven evidence of Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 7.1 years of experience, this Applied ML Engineer represents a Tier 2 fit. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -12296,20 +12296,20 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
             "information retrieval",
             "ai engineer",
-            "ranking",
-            "pytorch",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
+            "faiss",
+            "recommendation",
             "semantic search",
             "recommendation systems",
-            "faiss",
-            "nlp engineer"
+            "production ml",
+            "retrieval",
+            "nlp engineer",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 35,
@@ -12370,7 +12370,7 @@
         "final_score": 4.531,
         "final_rank": 45,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.7 years of experience, this NLP Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A NLP Engineer with 6.7 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -12552,17 +12552,17 @@
         "archetype_confidence": 0.78,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "vector search",
             "information retrieval",
+            "pinecone",
             "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
-            "machine learning engineer",
+            "recommendation",
+            "vector search",
+            "production ml",
             "retrieval",
-            "production ml"
+            "machine learning engineer",
+            "ranking",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -12623,7 +12623,7 @@
         "final_score": 4.5148,
         "final_rank": 46,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 8.0 years of industry experience as a Senior Machine Learning Engineer. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "This candidate brings 8.0 years of industry experience as a Senior Machine Learning Engineer. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -12798,17 +12798,17 @@
         "archetype_confidence": 0.51,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
-            "milvus",
             "information retrieval",
-            "sentence transformers",
-            "ml engineer",
-            "ranking",
-            "pytorch",
-            "retrieval",
+            "faiss",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "milvus",
+            "ml engineer",
             "semantic search",
-            "faiss"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -12869,7 +12869,7 @@
         "final_score": 4.51,
         "final_rank": 47,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.8 years of industry experience as a Senior Software Engineer (ML). They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.8 years of industry experience as a Senior Software Engineer (ML). They demonstrate strong capability in Strong product-company background.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Strong product-company background."
         ],
@@ -13072,19 +13072,19 @@
         "archetype_confidence": 0.58,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "milvus",
             "embeddings",
             "bm25",
-            "ranking",
+            "recommendation",
+            "semantic search",
+            "re-ranking",
             "production ml",
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "ranking",
             "search engineer",
             "qdrant",
-            "retrieval",
-            "re-ranking",
-            "semantic search",
-            "ml engineer"
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 31,
@@ -13145,7 +13145,7 @@
         "final_score": 4.4932,
         "final_rank": 48,
         "fit_tier": "Tier 1",
-        "explanation": "A AI Research Engineer with 5.0 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.0 years of industry experience as a AI Research Engineer. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -13351,18 +13351,18 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "ai engineer",
             "embeddings",
+            "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
+            "recommendation",
+            "recommendation systems",
+            "production ml",
             "retrieval",
             "machine learning engineer",
-            "production ml",
             "semantic search",
-            "recommendation systems"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -13423,7 +13423,7 @@
         "final_score": 4.4844,
         "final_rank": 49,
         "fit_tier": "Tier 2",
-        "explanation": "A AI Engineer with 6.3 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "This candidate brings 6.3 years of industry experience as a AI Engineer. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -13628,19 +13628,19 @@
         "archetype_confidence": 0.72,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "applied ml engineer",
             "information retrieval",
-            "ai engineer",
-            "bm25",
-            "ranking",
+            "applied ml engineer",
             "faiss",
+            "bm25",
+            "recommendation",
+            "ai engineer",
+            "recommendation systems",
             "retrieval",
+            "ml engineer",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 41,
@@ -13701,7 +13701,7 @@
         "final_score": 4.4657,
         "final_rank": 50,
         "fit_tier": "Tier 2",
-        "explanation": "With 5.7 years of experience, this Applied ML Engineer represents a Tier 2 fit. They show proven evidence of Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "A Applied ML Engineer with 5.7 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -13930,19 +13930,19 @@
         "archetype_confidence": 0.54,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "vector search",
-            "pinecone",
-            "nlp",
-            "ai engineer",
             "embeddings",
-            "ranking",
-            "search engineer",
+            "pinecone",
+            "ai engineer",
+            "recommendation",
+            "vector search",
+            "semantic search",
+            "weaviate",
+            "recommendation systems",
             "retrieval",
             "machine learning engineer",
-            "semantic search",
-            "recommendation systems"
+            "search engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -14003,7 +14003,7 @@
         "final_score": 4.4495,
         "final_rank": 51,
         "fit_tier": "Tier 2",
-        "explanation": "A Search Engineer with 7.8 years of experience who emerged as a Tier 2 profile. They show proven evidence of Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "With 7.8 years of experience, this Search Engineer represents a Tier 2 fit. They show proven evidence of Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -14230,17 +14230,17 @@
         "archetype_confidence": 0.67,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "elasticsearch",
-            "nlp",
             "hugging face",
+            "pinecone",
             "ai engineer",
             "bm25",
-            "ranking",
-            "machine learning engineer",
+            "recommendation",
+            "production ml",
             "retrieval",
-            "production ml"
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 31,
@@ -14301,7 +14301,7 @@
         "final_score": 4.4453,
         "final_rank": 52,
         "fit_tier": "Tier 2",
-        "explanation": "A Staff Machine Learning Engineer with 8.6 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 8.6 years of experience, this Staff Machine Learning Engineer represents a Tier 2 fit. The profile is highlighted by their background in Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -14528,19 +14528,19 @@
         "archetype_confidence": 0.63,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
-            "ai engineer",
             "embeddings",
-            "sentence transformers",
+            "ai engineer",
             "bm25",
-            "ranking",
-            "retrieval",
-            "qdrant",
-            "machine learning engineer",
+            "recommendation",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "retrieval",
+            "sentence transformers",
+            "ranking",
+            "machine learning engineer",
+            "elasticsearch",
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 31,
@@ -14601,7 +14601,7 @@
         "final_score": 4.4378,
         "final_rank": 53,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 7.7 years of industry experience as a Recommendation Systems Engineer. They show proven evidence of Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "With 7.7 years of experience, this Recommendation Systems Engineer represents a Tier 2 fit. They show proven evidence of Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -14814,19 +14814,19 @@
         "archetype_confidence": 0.52,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
             "pinecone",
-            "vector search",
-            "nlp",
+            "faiss",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
+            "recommendation",
+            "vector search",
+            "recommendation systems",
             "retrieval",
+            "sentence transformers",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 27,
@@ -14887,7 +14887,7 @@
         "final_score": 4.4113,
         "final_rank": 54,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.7 years of industry experience as a Senior Data Scientist. They show proven evidence of Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.7 years of industry experience as a Senior Data Scientist. The profile is highlighted by their background in Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -15100,16 +15100,16 @@
         "archetype_confidence": 0.41,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "embeddings",
-            "ranking",
+            "pinecone",
+            "recommendation",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -15170,7 +15170,7 @@
         "final_score": 4.3963,
         "final_rank": 55,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 5.4 years of industry experience as a Senior Software Engineer (ML). They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.4 years of industry experience as a Senior Software Engineer (ML). The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -15365,19 +15365,19 @@
         "archetype_confidence": 0.69,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
-            "milvus",
-            "information retrieval",
-            "ai engineer",
             "embeddings",
-            "ranking",
+            "information retrieval",
+            "pinecone",
+            "faiss",
+            "recommendation",
+            "ai engineer",
+            "recommendation systems",
             "retrieval",
+            "milvus",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems",
-            "faiss"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 33,
@@ -15438,7 +15438,7 @@
         "final_score": 4.3798,
         "final_rank": 56,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 4.8 years of industry experience as a Recommendation Systems Engineer. They demonstrate strong capability in Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "This candidate brings 4.8 years of industry experience as a Recommendation Systems Engineer. The profile is highlighted by their background in Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -15621,15 +15621,15 @@
         "archetype_confidence": 0.5,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
             "pinecone",
-            "nlp",
             "ai engineer",
-            "ranking",
+            "recommendation",
+            "recommendation systems",
             "retrieval",
             "machine learning engineer",
             "semantic search",
-            "recommendation systems"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 21,
@@ -15690,7 +15690,7 @@
         "final_score": 4.3721,
         "final_rank": 57,
         "fit_tier": "Tier 2",
-        "explanation": "With 5.2 years of experience, this Senior Data Scientist represents a Tier 2 fit. The profile is highlighted by their background in Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.2 years of industry experience as a Senior Data Scientist. The profile is highlighted by their background in Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -15945,22 +15945,22 @@
         "archetype_confidence": 0.73,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
             "pinecone",
-            "vector search",
-            "weaviate",
-            "elasticsearch",
-            "milvus",
             "ai engineer",
-            "sentence transformers",
-            "ranking",
+            "recommendation",
+            "vector search",
+            "semantic search",
+            "weaviate",
+            "re-ranking",
             "production ml",
             "retrieval",
+            "sentence transformers",
+            "milvus",
+            "nlp engineer",
+            "ranking",
+            "elasticsearch",
             "qdrant",
-            "search system",
-            "re-ranking",
-            "semantic search",
-            "nlp engineer"
+            "search system"
         ],
         "archetype_scores": {
             "search_ml_engineer": 43,
@@ -16021,7 +16021,7 @@
         "final_score": 4.361,
         "final_rank": 58,
         "fit_tier": "Tier 1",
-        "explanation": "A Senior NLP Engineer with 8.0 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "With 8.0 years of experience, this Senior NLP Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -16204,16 +16204,16 @@
         "archetype_confidence": 0.43,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
             "pinecone",
-            "nlp",
-            "ranking",
-            "pytorch",
-            "production ml",
-            "search engineer",
-            "retrieval",
+            "recommendation",
             "re-ranking",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "search engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 25,
@@ -16274,7 +16274,7 @@
         "final_score": 4.3587,
         "final_rank": 59,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.0 years of experience, this AI Research Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.0 years of industry experience as a AI Research Engineer. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -16492,20 +16492,20 @@
         "archetype_confidence": 0.79,
         "is_target_archetype": true,
         "archetype_signals": [
-            "weaviate",
-            "nlp",
-            "ai engineer",
-            "sentence transformers",
+            "reranking",
             "bm25",
-            "pytorch",
+            "ai engineer",
+            "weaviate",
+            "production ml",
+            "retrieval",
+            "sentence transformers",
             "ranking",
             "machine learning engineer",
+            "semantic search",
             "qdrant",
-            "retrieval",
-            "reranking",
+            "nlp",
             "search system",
-            "production ml",
-            "semantic search"
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 38,
@@ -16566,7 +16566,7 @@
         "final_score": 4.3578,
         "final_rank": 60,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 6.4 years of industry experience as a Staff Machine Learning Engineer. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "A Staff Machine Learning Engineer with 6.4 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -16741,16 +16741,16 @@
         "archetype_confidence": 0.43,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
             "recommendation",
             "weaviate",
-            "nlp",
-            "embeddings",
-            "ranking",
-            "pytorch",
-            "retrieval",
-            "production ml",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 16,
@@ -16811,7 +16811,7 @@
         "final_score": 4.3472,
         "final_rank": 61,
         "fit_tier": "Tier 1",
-        "explanation": "A AI Specialist with 4.9 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A AI Specialist with 4.9 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -16999,19 +16999,19 @@
         "archetype_confidence": 0.48,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "nlp",
-            "ai engineer",
             "embeddings",
+            "faiss",
+            "recommendation",
+            "ai engineer",
+            "weaviate",
+            "re-ranking",
+            "production ml",
+            "retrieval",
             "sentence transformers",
             "ml engineer",
             "ranking",
-            "pytorch",
-            "production ml",
-            "retrieval",
-            "re-ranking",
-            "faiss"
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 26,
@@ -17072,7 +17072,7 @@
         "final_score": 4.3127,
         "final_rank": 62,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 6.6 years of industry experience as a Senior Software Engineer (ML). They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "A Senior Software Engineer (ML) with 6.6 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -17237,15 +17237,15 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "weaviate",
             "vector search",
-            "nlp",
-            "ranking",
+            "weaviate",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -17306,7 +17306,7 @@
         "final_score": 4.307,
         "final_rank": 63,
         "fit_tier": "Tier 1",
-        "explanation": "With 6.4 years of experience, this Junior ML Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "This candidate brings 6.4 years of industry experience as a Junior ML Engineer. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -17538,21 +17538,21 @@
         "archetype_confidence": 0.5,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "vector search",
-            "elasticsearch",
-            "nlp",
-            "applied ml engineer",
             "information retrieval",
+            "applied ml engineer",
             "ai engineer",
-            "ranking",
-            "retrieval",
-            "machine learning engineer",
-            "production ml",
+            "recommendation",
+            "vector search",
             "semantic search",
+            "weaviate",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -17613,7 +17613,7 @@
         "final_score": 4.3037,
         "final_rank": 64,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.5 years of industry experience as a Applied ML Engineer. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "With 5.5 years of experience, this Applied ML Engineer represents a Tier 2 fit. The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background.",
@@ -17815,12 +17815,12 @@
         "archetype_signals": [
             "pinecone",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "milvus",
-            "production ml",
             "semantic search",
-            "ml engineer"
+            "production ml",
+            "milvus",
+            "ml engineer",
+            "elasticsearch",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -17881,7 +17881,7 @@
         "final_score": 4.3032,
         "final_rank": 65,
         "fit_tier": "Tier 2",
-        "explanation": "A ML Engineer with 6.6 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "This candidate brings 6.6 years of industry experience as a ML Engineer. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -18095,16 +18095,16 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "nlp",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
+            "re-ranking",
+            "recommendation systems",
             "production ml",
             "retrieval",
-            "re-ranking",
+            "sentence transformers",
+            "ml engineer",
             "semantic search",
-            "recommendation systems",
-            "ml engineer"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 25,
@@ -18165,7 +18165,7 @@
         "final_score": 4.3023,
         "final_rank": 66,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 4.9 years of industry experience as a Senior Software Engineer (ML). The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "A Senior Software Engineer (ML) with 4.9 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -18350,15 +18350,15 @@
         "archetype_confidence": 0.5,
         "is_target_archetype": true,
         "archetype_signals": [
-            "vector search",
-            "nlp",
-            "information retrieval",
             "embeddings",
+            "information retrieval",
             "bm25",
-            "ranking",
-            "retrieval",
+            "vector search",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 22,
@@ -18419,7 +18419,7 @@
         "final_score": 4.301,
         "final_rank": 67,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.2 years of experience, this ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 5.2 years of experience, this ML Engineer represents a Tier 1 fit. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -18615,14 +18615,14 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "nlp",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
-            "retrieval",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 19,
@@ -18683,7 +18683,7 @@
         "final_score": 4.2795,
         "final_rank": 68,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 6.0 years of industry experience as a ML Engineer. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 6.0 years of experience, this ML Engineer represents a Tier 2 fit. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -18896,14 +18896,14 @@
         "archetype_confidence": 0.4,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
             "embeddings",
-            "sentence transformers",
             "bm25",
+            "recommendation",
             "production ml",
-            "ml engineer"
+            "sentence transformers",
+            "ml engineer",
+            "elasticsearch",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 17,
@@ -18964,7 +18964,7 @@
         "final_score": 4.2681,
         "final_rank": 69,
         "fit_tier": "Tier 1",
-        "explanation": "A Junior ML Engineer with 6.7 years of experience who emerged as a Tier 1 profile. They show proven evidence of Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "A Junior ML Engineer with 6.7 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -19159,18 +19159,18 @@
         "archetype_confidence": 0.57,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "ai engineer",
             "recommendation",
             "vector search",
-            "elasticsearch",
-            "nlp",
-            "ai engineer",
-            "embeddings",
-            "ranking",
-            "pytorch",
-            "machine learning engineer",
-            "retrieval",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "retrieval",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -19231,7 +19231,7 @@
         "final_score": 4.2623,
         "final_rank": 70,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 4.5 years of industry experience as a Machine Learning Engineer. They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 4.5 years of industry experience as a Machine Learning Engineer. They demonstrate strong capability in Strong product-company background.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -19435,18 +19435,18 @@
         "archetype_confidence": 0.72,
         "is_target_archetype": true,
         "archetype_signals": [
-            "weaviate",
-            "vector search",
-            "nlp",
             "hugging face",
+            "faiss",
             "ai engineer",
-            "ranking",
-            "retrieval",
-            "qdrant",
             "reranking",
+            "vector search",
+            "weaviate",
             "production ml",
+            "retrieval",
+            "ranking",
             "semantic search",
-            "faiss"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 34,
@@ -19507,7 +19507,7 @@
         "final_score": 4.2615,
         "final_rank": 71,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 8.6 years of industry experience as a Lead AI Engineer. They demonstrate strong capability in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 8.6 years of industry experience as a Lead AI Engineer. They demonstrate strong capability in Strong product-company background.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -19699,16 +19699,16 @@
         "archetype_confidence": 0.4,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
             "information retrieval",
-            "ranking",
-            "pytorch",
-            "retrieval",
-            "production ml",
+            "pinecone",
+            "recommendation",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -19769,7 +19769,7 @@
         "final_score": 4.2522,
         "final_rank": 72,
         "fit_tier": "Tier 2",
-        "explanation": "A AI Specialist with 6.4 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "This candidate brings 6.4 years of industry experience as a AI Specialist. They show proven evidence of Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -19975,16 +19975,16 @@
         "archetype_confidence": 0.43,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
             "information retrieval",
             "ai engineer",
-            "sentence transformers",
-            "pytorch",
-            "retrieval",
-            "qdrant",
             "production ml",
+            "retrieval",
+            "sentence transformers",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "qdrant",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 20,
@@ -20045,7 +20045,7 @@
         "final_score": 4.2054,
         "final_rank": 73,
         "fit_tier": "Tier 2",
-        "explanation": "A Data Scientist with 4.5 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "With 4.5 years of experience, this Data Scientist represents a Tier 2 fit. They show proven evidence of Strong product-company background.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Strong product-company background."
         ],
@@ -20225,15 +20225,15 @@
         "archetype_confidence": 0.4,
         "is_target_archetype": true,
         "archetype_signals": [
+            "ai engineer",
+            "recommendation systems",
+            "production ml",
+            "retrieval",
+            "milvus",
+            "ml engineer",
             "elasticsearch",
             "nlp",
-            "milvus",
-            "ai engineer",
-            "pytorch",
-            "retrieval",
-            "production ml",
-            "recommendation systems",
-            "ml engineer"
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 19,
@@ -20294,7 +20294,7 @@
         "final_score": 4.1811,
         "final_rank": 74,
         "fit_tier": "Tier 2",
-        "explanation": "With 4.9 years of experience, this ML Engineer represents a Tier 2 fit. They show proven evidence of Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "This candidate brings 4.9 years of industry experience as a ML Engineer. The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -20486,17 +20486,17 @@
         "archetype_confidence": 0.45,
         "is_target_archetype": true,
         "archetype_signals": [
-            "vector search",
-            "nlp",
             "hugging face",
             "information retrieval",
             "ai engineer",
-            "sentence transformers",
-            "pytorch",
-            "retrieval",
-            "qdrant",
+            "vector search",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "sentence transformers",
+            "ml engineer",
+            "qdrant",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 25,
@@ -20557,7 +20557,7 @@
         "final_score": 4.1626,
         "final_rank": 75,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 6.1 years of industry experience as a ML Engineer. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "With 6.1 years of experience, this ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -20760,15 +20760,15 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "weaviate",
             "vector search",
-            "nlp",
-            "ranking",
+            "weaviate",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 27,
@@ -20829,7 +20829,7 @@
         "final_score": 4.1623,
         "final_rank": 76,
         "fit_tier": "Tier 1",
-        "explanation": "With 4.4 years of experience, this Junior ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A Junior ML Engineer with 4.4 years of experience who emerged as a Tier 1 profile. The profile is highlighted by their background in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -21040,17 +21040,17 @@
         "archetype_confidence": 0.38,
         "is_target_archetype": true,
         "archetype_signals": [
+            "ai engineer",
             "recommendation",
             "weaviate",
-            "nlp",
-            "ai engineer",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
-            "ml engineer"
+            "sentence transformers",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 21,
@@ -21299,18 +21299,18 @@
         "archetype_confidence": 0.64,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "ai engineer",
             "embeddings",
+            "ai engineer",
             "bm25",
-            "pytorch",
+            "recommendation",
+            "recommendation systems",
+            "retrieval",
             "ranking",
             "machine learning engineer",
-            "qdrant",
-            "retrieval",
             "semantic search",
-            "recommendation systems"
+            "qdrant",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 32,
@@ -21371,7 +21371,7 @@
         "final_score": 4.1408,
         "final_rank": 78,
         "fit_tier": "Tier 3",
-        "explanation": "With 5.1 years of experience, this Machine Learning Engineer represents a Tier 3 fit. They demonstrate strong capability in Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "A Machine Learning Engineer with 5.1 years of experience who emerged as a Tier 3 profile. They show proven evidence of Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background."
         ],
@@ -21568,13 +21568,13 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "nlp",
-            "ranking",
+            "re-ranking",
             "production ml",
             "retrieval",
+            "ml engineer",
+            "ranking",
             "qdrant",
-            "re-ranking",
-            "ml engineer"
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 23,
@@ -21635,7 +21635,7 @@
         "final_score": 4.1388,
         "final_rank": 79,
         "fit_tier": "Tier 1",
-        "explanation": "With 5.8 years of experience, this ML Engineer represents a Tier 1 fit. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "A ML Engineer with 5.8 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -21844,19 +21844,19 @@
         "archetype_confidence": 0.65,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
             "hugging face",
+            "embeddings",
             "information retrieval",
             "ai engineer",
-            "sentence transformers",
-            "embeddings",
-            "ranking",
-            "machine learning engineer",
-            "retrieval",
+            "recommendation",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "retrieval",
+            "sentence transformers",
+            "machine learning engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 35,
@@ -21917,7 +21917,7 @@
         "final_score": 4.1053,
         "final_rank": 80,
         "fit_tier": "Tier 2",
-        "explanation": "A Machine Learning Engineer with 6.0 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Strong product-company background.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "A Machine Learning Engineer with 6.0 years of experience who emerged as a Tier 2 profile. They show proven evidence of Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -22139,15 +22139,15 @@
         "archetype_confidence": 0.37,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
-            "milvus",
             "embeddings",
-            "ranking",
+            "recommendation",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
-            "ml engineer"
+            "milvus",
+            "ml engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 20,
@@ -22426,16 +22426,16 @@
         "archetype_confidence": 0.42,
         "is_target_archetype": true,
         "archetype_signals": [
+            "hugging face",
+            "faiss",
             "recommendation",
             "vector search",
-            "nlp",
-            "hugging face",
-            "ml engineer",
-            "ranking",
+            "re-ranking",
             "production ml",
             "retrieval",
-            "re-ranking",
-            "faiss"
+            "ml engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 22,
@@ -22496,7 +22496,7 @@
         "final_score": 4.0704,
         "final_rank": 82,
         "fit_tier": "Tier 2",
-        "explanation": "With 5.3 years of experience, this AI Specialist represents a Tier 2 fit. The profile is highlighted by their background in Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.3 years of industry experience as a AI Specialist. They show proven evidence of Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -22695,18 +22695,18 @@
         "archetype_confidence": 0.49,
         "is_target_archetype": true,
         "archetype_signals": [
+            "faiss",
             "recommendation",
-            "weaviate",
-            "nlp",
-            "ml engineer",
-            "ranking",
-            "pytorch",
-            "production ml",
-            "search engineer",
-            "retrieval",
-            "re-ranking",
             "semantic search",
-            "faiss"
+            "weaviate",
+            "re-ranking",
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "search engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 29,
@@ -22767,7 +22767,7 @@
         "final_score": 4.0694,
         "final_rank": 83,
         "fit_tier": "Tier 2",
-        "explanation": "With 4.9 years of experience, this AI Research Engineer represents a Tier 2 fit. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "This candidate brings 4.9 years of industry experience as a AI Research Engineer. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -22978,17 +22978,17 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
-            "ai engineer",
             "embeddings",
-            "sentence transformers",
+            "pinecone",
+            "faiss",
+            "ai engineer",
             "bm25",
-            "ranking",
-            "machine learning engineer",
+            "recommendation",
             "recommendation systems",
-            "faiss"
+            "sentence transformers",
+            "machine learning engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 24,
@@ -23049,7 +23049,7 @@
         "final_score": 4.0438,
         "final_rank": 84,
         "fit_tier": "Tier 2",
-        "explanation": "A AI Engineer with 5.4 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Strong product-company background.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.4 years of industry experience as a AI Engineer. They demonstrate strong capability in Strong product-company background.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -23268,13 +23268,13 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "pinecone",
-            "weaviate",
-            "nlp",
-            "milvus",
             "ai engineer",
-            "retrieval",
+            "weaviate",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 17,
@@ -23335,7 +23335,7 @@
         "final_score": 3.9955,
         "final_rank": 85,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 5.1 years of industry experience as a ML Engineer. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "With 5.1 years of experience, this ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -23539,15 +23539,15 @@
         "archetype_confidence": 0.39,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "nlp",
             "hugging face",
-            "ranking",
-            "production ml",
-            "qdrant",
+            "recommendation",
             "re-ranking",
+            "production ml",
+            "ml engineer",
+            "ranking",
             "semantic search",
-            "ml engineer"
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 19,
@@ -23608,7 +23608,7 @@
         "final_score": 3.9749,
         "final_rank": 86,
         "fit_tier": "Tier 2",
-        "explanation": "With 5.2 years of experience, this Senior Software Engineer (ML) represents a Tier 2 fit. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "A Senior Software Engineer (ML) with 5.2 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -23817,17 +23817,17 @@
         "archetype_confidence": 0.59,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "elasticsearch",
-            "nlp",
-            "milvus",
             "ai engineer",
-            "sentence transformers",
-            "search engineer",
-            "retrieval",
-            "machine learning engineer",
+            "recommendation",
             "semantic search",
-            "recommendation systems"
+            "recommendation systems",
+            "retrieval",
+            "sentence transformers",
+            "elasticsearch",
+            "milvus",
+            "machine learning engineer",
+            "search engineer",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 24,
@@ -23888,7 +23888,7 @@
         "final_score": 3.9738,
         "final_rank": 87,
         "fit_tier": "Tier 1",
-        "explanation": "A Search Engineer with 4.2 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Strong product-company background.. No major red flags were detected during the automated screen.",
+        "explanation": "With 4.2 years of experience, this Search Engineer represents a Tier 1 fit. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Strong product-company background.",
             "Direct experience with target vector infrastructure."
@@ -24049,13 +24049,13 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "vector search",
-            "nlp",
-            "ranking",
-            "pytorch",
-            "retrieval",
             "production ml",
+            "retrieval",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -24116,7 +24116,7 @@
         "final_score": 3.9343,
         "final_rank": 88,
         "fit_tier": "Tier 2",
-        "explanation": "A ML Engineer with 5.8 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "This candidate brings 5.8 years of industry experience as a ML Engineer. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -24306,16 +24306,16 @@
         "archetype_confidence": 0.38,
         "is_target_archetype": true,
         "archetype_signals": [
-            "weaviate",
-            "nlp",
-            "milvus",
             "information retrieval",
             "ai engineer",
-            "retrieval",
-            "qdrant",
-            "production ml",
+            "weaviate",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 20,
@@ -24376,7 +24376,7 @@
         "final_score": 3.9299,
         "final_rank": 89,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 5.0 years of industry experience as a AI Specialist. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "A AI Specialist with 5.0 years of experience who emerged as a Tier 1 profile. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -24610,19 +24610,19 @@
         "archetype_confidence": 0.55,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "pinecone",
-            "nlp",
-            "milvus",
             "embeddings",
-            "sentence transformers",
-            "ranking",
-            "pytorch",
+            "pinecone",
+            "recommendation",
+            "re-ranking",
             "production ml",
             "retrieval",
+            "sentence transformers",
+            "milvus",
+            "ml engineer",
+            "ranking",
             "qdrant",
-            "re-ranking",
-            "ml engineer"
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 34,
@@ -24683,7 +24683,7 @@
         "final_score": 3.8924,
         "final_rank": 90,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 5.3 years of industry experience as a ML Engineer. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
+        "explanation": "This candidate brings 5.3 years of industry experience as a ML Engineer. They demonstrate strong capability in Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -24843,12 +24843,12 @@
         "archetype_confidence": 0.42,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
             "ai engineer",
-            "pytorch",
-            "retrieval",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 13,
@@ -24909,7 +24909,7 @@
         "final_score": 3.8081,
         "final_rank": 91,
         "fit_tier": "Tier 3",
-        "explanation": "With 6.4 years of experience, this Junior ML Engineer represents a Tier 3 fit. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "This candidate brings 6.4 years of industry experience as a Junior ML Engineer. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history."
         ],
@@ -25106,13 +25106,13 @@
         "archetype_confidence": 0.39,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
-            "ranking",
-            "retrieval",
-            "qdrant",
-            "production ml",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "qdrant",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -25173,7 +25173,7 @@
         "final_score": 3.797,
         "final_rank": 92,
         "fit_tier": "Tier 1",
-        "explanation": "This candidate brings 4.9 years of industry experience as a Junior ML Engineer. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "With 4.9 years of experience, this Junior ML Engineer represents a Tier 1 fit. They show proven evidence of Proven production deployment history.. They show excellent logistical alignment with our hiring cadence.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -25361,17 +25361,17 @@
         "archetype_confidence": 0.56,
         "is_target_archetype": true,
         "archetype_signals": [
+            "embeddings",
+            "information retrieval",
             "recommendation",
             "weaviate",
-            "nlp",
-            "milvus",
-            "information retrieval",
-            "embeddings",
-            "ranking",
-            "pytorch",
-            "retrieval",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 25,
@@ -25432,7 +25432,7 @@
         "final_score": 3.7647,
         "final_rank": 93,
         "fit_tier": "Tier 2",
-        "explanation": "A Junior ML Engineer with 6.6 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "A Junior ML Engineer with 6.6 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -25632,13 +25632,13 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "recommendation",
-            "nlp",
-            "ranking",
-            "pytorch",
-            "production ml",
             "re-ranking",
             "recommendation systems",
-            "ml engineer"
+            "production ml",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 22,
@@ -25699,7 +25699,7 @@
         "final_score": 3.733,
         "final_rank": 94,
         "fit_tier": "Tier 2",
-        "explanation": "With 6.3 years of experience, this ML Engineer represents a Tier 2 fit. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 6.3 years of experience, this ML Engineer represents a Tier 2 fit. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -25882,16 +25882,16 @@
         "archetype_confidence": 0.39,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "vector search",
-            "nlp",
             "hugging face",
-            "ranking",
-            "search engineer",
-            "retrieval",
+            "recommendation",
+            "vector search",
+            "weaviate",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "search engineer",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 19,
@@ -25952,7 +25952,7 @@
         "final_score": 3.7121,
         "final_rank": 95,
         "fit_tier": "Tier 3",
-        "explanation": "This candidate brings 6.4 years of industry experience as a AI Research Engineer. They show proven evidence of Proven production deployment history.. One area of concern during screening is: Potential culture mismatch: Pure consulting background.",
+        "explanation": "With 6.4 years of experience, this AI Research Engineer represents a Tier 3 fit. The profile is highlighted by their background in Proven production deployment history.. A notable risk factor to evaluate is: Potential culture mismatch: Pure consulting background.",
         "green_flags": [
             "Proven production deployment history."
         ],
@@ -26149,12 +26149,12 @@
         "is_target_archetype": true,
         "archetype_signals": [
             "vector search",
-            "nlp",
-            "ranking",
-            "pytorch",
-            "retrieval",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 18,
@@ -26215,7 +26215,7 @@
         "final_score": 3.6947,
         "final_rank": 96,
         "fit_tier": "Tier 2",
-        "explanation": "A Junior ML Engineer with 5.2 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 5.2 years of experience, this Junior ML Engineer represents a Tier 2 fit. The profile is highlighted by their background in Proven production deployment history.. A notable risk factor to evaluate is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -26435,15 +26435,15 @@
         "archetype_confidence": 0.42,
         "is_target_archetype": true,
         "archetype_signals": [
-            "elasticsearch",
-            "nlp",
             "hugging face",
-            "milvus",
             "bm25",
-            "ranking",
-            "retrieval",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "milvus",
+            "ml engineer",
+            "elasticsearch",
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 22,
@@ -26504,7 +26504,7 @@
         "final_score": 3.6805,
         "final_rank": 97,
         "fit_tier": "Tier 2",
-        "explanation": "A ML Engineer with 6.4 years of experience who emerged as a Tier 2 profile. They show proven evidence of Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
+        "explanation": "A ML Engineer with 6.4 years of experience who emerged as a Tier 2 profile. They demonstrate strong capability in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -26657,13 +26657,13 @@
         "archetype_confidence": 0.47,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
-            "ai engineer",
-            "pytorch",
             "faiss",
-            "retrieval",
+            "ai engineer",
             "production ml",
-            "ml engineer"
+            "retrieval",
+            "ml engineer",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 15,
@@ -26724,7 +26724,7 @@
         "final_score": 3.6501,
         "final_rank": 98,
         "fit_tier": "Tier 2",
-        "explanation": "With 4.5 years of experience, this Junior ML Engineer represents a Tier 2 fit. They show proven evidence of Strong product-company background.. The profile presents cleanly with strong logistical alignment.",
+        "explanation": "With 4.5 years of experience, this Junior ML Engineer represents a Tier 2 fit. They show proven evidence of Strong product-company background.. No major red flags were detected during the automated screen.",
         "green_flags": [
             "Strong product-company background."
         ],
@@ -26911,19 +26911,19 @@
         "archetype_confidence": 0.51,
         "is_target_archetype": true,
         "archetype_signals": [
-            "recommendation",
-            "weaviate",
-            "nlp",
             "ai engineer",
             "bm25",
-            "pytorch",
-            "ranking",
-            "production ml",
-            "retrieval",
-            "re-ranking",
-            "semantic search",
+            "recommendation",
+            "weaviate",
             "recommendation systems",
-            "ml engineer"
+            "re-ranking",
+            "retrieval",
+            "production ml",
+            "ml engineer",
+            "semantic search",
+            "ranking",
+            "nlp",
+            "pytorch"
         ],
         "archetype_scores": {
             "search_ml_engineer": 27,
@@ -26984,7 +26984,7 @@
         "final_score": 3.6461,
         "final_rank": 99,
         "fit_tier": "Tier 2",
-        "explanation": "A Data Scientist with 4.9 years of experience who emerged as a Tier 2 profile. The profile is highlighted by their background in Proven production deployment history.. One area of concern during screening is: High friction: Long notice period.",
+        "explanation": "With 4.9 years of experience, this Data Scientist represents a Tier 2 fit. The profile is highlighted by their background in Proven production deployment history.. However, we note the following constraint: High friction: Long notice period.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."
@@ -27153,13 +27153,13 @@
         "archetype_confidence": 0.41,
         "is_target_archetype": true,
         "archetype_signals": [
-            "nlp",
-            "milvus",
-            "ranking",
-            "retrieval",
             "production ml",
+            "retrieval",
+            "milvus",
+            "ml engineer",
             "semantic search",
-            "ml engineer"
+            "ranking",
+            "nlp"
         ],
         "archetype_scores": {
             "search_ml_engineer": 16,
@@ -27220,7 +27220,7 @@
         "final_score": 3.356,
         "final_rank": 100,
         "fit_tier": "Tier 2",
-        "explanation": "This candidate brings 5.3 years of industry experience as a ML Engineer. They demonstrate strong capability in Proven production deployment history.. No major red flags were detected during the automated screen.",
+        "explanation": "A ML Engineer with 5.3 years of experience who emerged as a Tier 2 profile. They show proven evidence of Proven production deployment history.. The profile presents cleanly with strong logistical alignment.",
         "green_flags": [
             "Proven production deployment history.",
             "Strong product-company background."

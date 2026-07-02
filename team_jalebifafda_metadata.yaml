@@ -1,0 +1,89 @@
+# Redrob Hackathon — Submission Metadata
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "jalebifafda"  
+
+primary_contact:
+  name: "Dipanshu Sharma"
+  email: "dipanshusharma266105@gmail.com"   
+  phone: "+91-8506882329"        
+
+team_members:
+  - name: "Dipanshu Sharma"
+    email: "dipanshusharma266105@gmail.com"
+    role: "Team Lead + Backend"         
+  - name: "Shivam Singh"
+    email: "shivamkumar36489@gmail.com"
+    role: "Backend + Data"   
+  - name: "Yogyata"
+    email: "yogyatabhoriya1907@gmail.com"
+    role: "Data + ppt"       
+  - name: "Juhi Chauhan"
+    email: "itz.juhi.1595@gmail.com"
+    role: "Data Analyst"       
+  
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/dipanshusharma4/AI-Recruiter"
+
+
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+# Required. A working hosted environment where the ranker can be run on a small
+# candidate sample. See Section 10.5 of submission_spec.md for acceptable
+# platforms (HuggingFace Spaces, Streamlit Cloud, Replit, Colab, Docker, Binder).
+
+reproduce_command: "python main.py --candidates ./candidates.jsonl --out ./team_jalebifafda.csv"
+# The single command that produces output.csv from candidates.jsonl.
+# Should run end-to-end within 5 minutes on CPU with 16GB RAM and no network.
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "ASUS Vivobook 15 (Intel Core i5-12500H)"                    
+  cpu_cores: 12                                  
+  ram_gb: 16                                   
+  python_version: "3.14.3"                      
+  os: "Windows 11 Home Single Language 64-bit"                         
+  uses_gpu_for_inference: false                
+  has_network_during_ranking: false             
+  pre_computation_required: true               
+  pre_computation_time_minutes: 5-10 minutes                            
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+# Transparency only — declared use is NOT penalized. Be honest. Stage 5 interview
+# may verify these declarations against your code; declarations that contradict
+# your code or your interview are flagged.
+ai_tools_used:
+  - "ChatGPT"
+  - "Gemini"
+  - "Claude"
+  - "Antigravity"
+  - "GitHub Copilot"
+       
+
+ai_usage_summary: |
+  Used ChatGPT and Gemini for brainstorming and concept clarification.
+  Used Claude and Antigravity for coding assistance and implementation guidance.
+  Used GitHub Copilot for code autocomplete and development.
+
+# ============================================================================
+# Approach summary (optional but recommended)
+# ============================================================================
+methodology_summary: |
+  Our AI Recruiter pipeline utilizes a highly optimized, two-stage deterministic architecture to achieve sub-60-second end-to-end processing entirely on standard CPUs. In Stage 1, a heavily optimized LightGBM model performs rapid, broad ranking to distill thousands of candidates into a top percentile using pre-computed embeddings and archetype scoring. In Stage 2, rather than relying on high-latency generative LLM APIs, we process the shortlisted candidates using our proprietary Pseudo-LLM Heuristic Engine. This engine leverages high-speed, vectorized Pandas array-intersections to dynamically extract explicit text flags directly from the candidate's career text, mapping them against JSON job description requirements. Because the pipeline exclusively uses explicit extractions and strict mathematical thresholds mapped to tonal dictionaries, it synthesizes highly tailored, human-readable reasoning deterministically with zero hallucination risk. This completely bypasses external API latency and data privacy risks while fully adhering to the 5-minute CPU-only offline constraint.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true        
+  code_is_original_work: true       
+  no_collusion: true                
+  honeypot_check_done: true     
+  reproduction_tested: true        

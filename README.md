@@ -39,7 +39,7 @@ python main.py --candidates ./candidates.jsonl --out ./output.csv
 ## 🧪 Live Demo
 
 Experience the speed and reasoning quality of the engine in our interactive sandbox demo:  
-🔗 **[Ultimate AI Recruiter Interactive Sandbox](https://huggingface.co/spaces/dipanshusharma4/AI Recruiter)**
+🔗 **[Ultimate AI Recruiter Interactive Sandbox](https://huggingface.co/spaces/diapnshusharma/AI-Recruiter)**
 
 ## 📂 Repository Structure
 

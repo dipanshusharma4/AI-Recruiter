@@ -35,3 +35,7 @@ candidates.jsonl
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+#validate submission
+validate_submission.py
+submission.csv

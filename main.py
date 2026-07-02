@@ -13,7 +13,7 @@ from featureEngineering.feature_engineering import build_feature_vector_batch
 from collections import Counter
 from embeddingSimilarity.embedding_similarity import run_embedding_similarity
 from gbmRanking.ranker import train_offline_ranker, apply_online_ranking, NUMERIC_FEATURES
-from explanationGeneration.pseudo_llm import finalize_recruiter_shortlist, export_submission
+from llmreranker.llmreranker import execute_step_8_reranking
 
 
 BASE_DIR = Path(__file__).parent
@@ -78,7 +78,7 @@ def main():
 
 
     # -----------------------------
-    # Step 1 - Step 4
+    # Step 1 - Step 8
     # -----------------------------
     print("\n===== STEP 1 : Feature Extraction =====")
     print("===== STEP 2 : Archetype Detection =====")
@@ -171,14 +171,15 @@ def main():
         df_ranked = apply_online_ranking(df_cands, model)
         
         # 5. Isolate top 500 downstream
-        df_top = df_ranked[df_ranked["in_top_500"] == True]
-
-        print("===== STEPS 8 & 9 : LLM Re-ranking & Explanations =====")
-        # Apply pseudo-LLM heuristic engine
-        df_top = finalize_recruiter_shortlist(df_top)
+        df_top = df_ranked[df_ranked["in_top_500"] == True].copy()
         
-        # 10. Export to submission CSV
-        print("\n===== FINAL: Generating Hackathon Submission =====")
+        # Step 8: LLM Re-ranking & Slicing
+        print("===== STEP 8 : LLM Re-ranking =====")
+        df_top = execute_step_8_reranking(df_top)
+        
+        # Step 9: Export Submission
+        print("===== STEP 9 : Export Submission =====")
+        from exporter.exporter import export_submission
         export_submission(df_top, "team_jalebifafda")
         
         # 6. Repack by mapping scores back to original nested candidates
@@ -194,21 +195,15 @@ def main():
                 # Move semantic_similarity_score into feature_vector if it's at the top level
                 if "semantic_similarity_score" in c_dict:
                     c_dict["feature_vector"]["semantic_similarity_score"] = c_dict.pop("semantic_similarity_score")
-                c_dict["gbm_score"] = rec["gbm_score"]
-                c_dict["gbm_rank"] = rec["gbm_rank"]
-                c_dict["llm_score"] = rec["llm_score"]
-                c_dict["final_score"] = rec["final_score"]
-                c_dict["final_rank"] = rec["final_rank"]
-                c_dict["fit_tier"] = rec.get("fit_tier", "")
-                c_dict["explanation"] = rec.get("explanation", "")
+                c_dict["gbm_score"] = rec.get("gbm_score")
+                c_dict["gbm_rank"] = rec.get("gbm_rank")
+                c_dict["llm_score"] = rec.get("llm_score")
+                c_dict["final_score"] = rec.get("final_score")
+                c_dict["final_rank"] = rec.get("final_rank")
+                c_dict["fit_tier"] = rec.get("fit_tier")
+                c_dict["explanation"] = rec.get("explanation")
                 c_dict["green_flags"] = rec.get("green_flags", [])
                 c_dict["red_flags"] = rec.get("red_flags", [])
-                
-                # Cleanup any stale fields from previous steps if they exist
-                for f in ["llm_rank", "llm_reasoning"]:
-                    if f in c_dict:
-                        del c_dict[f]
-                        
                 final_cands.append(c_dict)
             
         filtered_candidates = final_cands
